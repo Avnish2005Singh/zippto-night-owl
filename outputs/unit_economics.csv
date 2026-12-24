@@ -1,0 +1,9 @@
+Metric,Night,Day
+Delivered orders,29343.0,144383.0
+Net revenue (INR),3336581.5704,20067264.7592
+Rider cost (INR),1701894.0,5026270.0
+Packaging cost (INR),205401.0,1010681.0
+Variable contribution (INR),1429286.5704,14030313.7592
+Fixed night store cost (INR),2097600.0,0.0
+Total contribution (INR),-668313.4295999999,14030313.7592
+Contribution per order (INR),-22.775906676208972,97.17427785265578

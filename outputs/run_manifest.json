@@ -1,0 +1,10 @@
+{
+  "dataset": "Zippto Night Owl v1.1",
+  "launch_start_ist": "2026-09-28T00:00:00",
+  "observation_end_timestamp_ist": "2026-11-23T05:03:47",
+  "bootstrap_repetitions": 3000,
+  "random_seed": 20261224,
+  "currency": "INR",
+  "night_definition_ist": "00:00 <= local hour < 04:00",
+  "generated_by": "zippto_night_owl.pipeline"
+}

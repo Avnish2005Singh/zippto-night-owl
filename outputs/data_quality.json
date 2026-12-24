@@ -1,0 +1,63 @@
+{
+  "raw_rows": 340249,
+  "raw_utc_timestamp_rows": 102224,
+  "utc_timestamp_rows_by_source_system": {
+    "legacy_pos": 102224
+  },
+  "raw_city_spellings": {
+    "Bengaluru": 80300,
+    "Mumbai": 72839,
+    "Gurugram": 42640,
+    "Hyderabad": 42111,
+    "Bombay": 15687,
+    "mumbai": 15577,
+    "bengaluru": 11624,
+    "Bangalore": 11578,
+    "BLR": 11501,
+    "Gurgaon": 9228,
+    "gurugram": 9088,
+    "hyderabad": 9041,
+    "Hyd": 9035
+  },
+  "normalized_city_counts": {
+    "Bengaluru": 115003,
+    "Mumbai": 104103,
+    "Gurugram": 60956,
+    "Hyderabad": 60187
+  },
+  "city_alias_spellings_standardized": [
+    "BLR",
+    "Bangalore",
+    "Bombay",
+    "Gurgaon",
+    "Hyd"
+  ],
+  "duplicate_order_ids": 3702,
+  "duplicate_order_rows_removed": 3702,
+  "unique_rows_after_deduplication": 336547,
+  "test_rows_after_deduplication": 900,
+  "status_counts_after_deduplication": {
+    "DELIVERED": 317851,
+    "REFUNDED": 10005,
+    "CANCELLED": 8691
+  },
+  "duplicate_business_conflicts": 0,
+  "delivered_orders_cleaned_all_weeks": 316981,
+  "test_orders_excluded": 900,
+  "non_delivered_non_test_rows_excluded": 18666,
+  "unique_refund_rows": 10005,
+  "refund_rows_linked_to_delivered_orders": 10005,
+  "refund_original_ids_without_delivered_order": 0,
+  "delivered_rows_missing_promised_minutes": 0,
+  "delivered_rows_missing_delivered_minutes": 0,
+  "unknown_city_values": 0,
+  "delivered_customer_dimension_misses": 0,
+  "delivered_store_dimension_misses": 0,
+  "delivered_rider_dimension_misses": 0,
+  "delivered_store_city_mismatches": 0,
+  "experiment_assigned_users_missing_from_customer_dimension": 0,
+  "total_refunded_gmv_inr": 3374553.45,
+  "experiment_assigned_users": 42000,
+  "experiment_unassigned_customers_with_night_orders": 0,
+  "observation_end_date_ist": "2026-11-23"
+}

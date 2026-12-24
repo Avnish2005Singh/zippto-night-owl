@@ -1,0 +1,13 @@
+number,question,answer,query
+1,Delivered orders after cleaning (all 16 weeks),"316,981",Q1 — query_appendix.md#q1
+2,Net GMV by city since launch (ranked),"Bengaluru: ₹32,123,771.74; Mumbai: ₹29,164,027.49; Gurugram: ₹17,017,372.66; Hyderabad: ₹16,815,852.52",Q2 — query_appendix.md#q2
+3,Night share of delivered orders since launch,16.89%,Q3 — query_appendix.md#q3
+4,Average GMV: night / day,₹475.08 / ₹575.30,Q4 — query_appendix.md#q4
+5,On-time delivery: night / day,80.31% / 66.58%,Q5 — query_appendix.md#q5
+6,Contribution margin/order: night / day,-₹22.78 / ₹97.17,Q6 — query_appendix.md#q6
+7,City with most negative night contribution/order,Hyderabad (-₹53.96/order),Q7 — query_appendix.md#q7
+8,Night repeat rate,"85.72% (7,687/8,968 customers)",Q8 — query_appendix.md#q8
+9,Refund rate: night / day,2.72% / 1.81%,Q9 — query_appendix.md#q9
+10,Duplicate order rows removed,"3,702",Q10 — query_appendix.md#q10
+11,Raw rows with UTC-stamped timestamps,"102,224",Q11 — query_appendix.md#q11
+12,Night orders/user: free / control; relative lift,0.7467 / 0.6501; +14.85% (95% bootstrap CI 10.38% to 19.77%),Q12 — query_appendix.md#q12
